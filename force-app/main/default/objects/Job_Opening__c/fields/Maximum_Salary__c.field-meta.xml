@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Maximum_Salary__c</fullName>
+    <description>Maximum annual salary offered for the job.</description>
+    <inlineHelpText>Enter the maximum annual salary for this position.</inlineHelpText>
+    <label>Maximum Salary</label>
+    <precision>18</precision>
+    <required>true</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>
